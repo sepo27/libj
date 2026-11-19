@@ -3,7 +3,8 @@
   "version": "0.1.5",
   "description": "Foo dummy package",
   "scripts": {
-    "version": "conventional-changelog -i CHANGELOG.md -s -n ../../.versionrc.js -l @libj/foo && git add CHANGELOG.md"
+    "version": "conventional-changelog -i CHANGELOG.md -s -n ../../.versionrc.js -l @libj/foo && git add CHANGELOG.md",
+    "prepare": "tsc -c ./tsconfig.json"
   },
   "main": "dist/index.js",
   "types": "./dist/index.d.ts",
