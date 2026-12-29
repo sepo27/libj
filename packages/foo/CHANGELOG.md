@@ -1,3 +1,12 @@
+## <small>0.1.6 (2026-12-29)</small>
+
+* packages/feat(foo): Dummy update foo package ([8201d0b](https://github.com/sepo27/libj/commit/8201d0b))
+* chore(foo): Update package.json ([9f1462e](https://github.com/sepo27/libj/commit/9f1462e))
+* chore(foo): Update tsconfig ([94e26b6](https://github.com/sepo27/libj/commit/94e26b6))
+* chore(foo): Update package.json ([1d8a8e0](https://github.com/sepo27/libj/commit/1d8a8e0))
+* chore(foo): Update tsconfig ([1750689](https://github.com/sepo27/libj/commit/1750689))
+* feat(foo): Update foo package.json ([0949b61](https://github.com/sepo27/libj/commit/0949b61))
+
 ## <small>0.1.5 (2026-11-19)</small>
 
 * packages/feat(foo): Dummy update foo package ([a0cc40e](https://github.com/sepo27/libj/commit/a0cc40e))
