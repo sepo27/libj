@@ -1,3 +1,7 @@
+## <small>0.1.9 (2026-12-29)</small>
+
+* feat(foo): Dummy update ([42f15f7](https://github.com/sepo27/libj/commit/42f15f7))
+
 ## <small>0.1.8 (2026-12-29)</small>
 
 * feat(foo): Dummy update ([88045ee](https://github.com/sepo27/libj/commit/88045ee))
