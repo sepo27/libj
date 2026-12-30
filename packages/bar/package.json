@@ -1,6 +1,6 @@
 {
   "name": "@libj/bar",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Dummy bar package",
   "main": "dist/index.js",
   "types": "./dist/index.d.ts",
