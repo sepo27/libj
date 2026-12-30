@@ -1,3 +1,10 @@
+## <small>0.1.11 (2026-12-30)</small>
+
+* chore: Add release scripts ([e4067f2](https://github.com/sepo27/libj/commit/e4067f2))
+* chore(release): Version ([59a6e8a](https://github.com/sepo27/libj/commit/59a6e8a))
+* packages/feat(foo): Dummy update ([9a57754](https://github.com/sepo27/libj/commit/9a57754))
+* feat(bar): Dummy update ([0e176e2](https://github.com/sepo27/libj/commit/0e176e2))
+
 ## <small>0.1.10 (2026-12-30)</small>
 
 * packages/feat(foo): Dummy update ([89dd357](https://github.com/sepo27/libj/commit/89dd357))
