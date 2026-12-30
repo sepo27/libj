@@ -9,4 +9,4 @@ Initialize new package '{name}'
 ```
 
 *(i) Update `{name}` for real package name*
-*(i) See `AGENTS.md` for instructions*
+*(i) See [the package initialization skill](.agents/skills/init-package/SKILL.md) for instructions*
