@@ -1,0 +1,23 @@
+{
+  "name": "@libj/bar",
+  "version": "0.0.0",
+  "description": "Dummy bar package",
+  "main": "dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist/",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "homepage": "https://github.com/sepo27/libj/tree/master/packages/bar#readme",
+  "author": "Sergey Poskachey <seregynp@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sepo27/libj.git"
+  },
+  "keywords": [],
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}
