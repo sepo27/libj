@@ -1,3 +1,10 @@
+## <small>0.1.10 (2026-12-30)</small>
+
+* packages/feat(foo): Dummy update ([89dd357](https://github.com/sepo27/libj/commit/89dd357))
+* chore: Extend Lerna config ([5f6a3b8](https://github.com/sepo27/libj/commit/5f6a3b8))
+* chore: Reorg AGENTS.md into skills ([aa621e9](https://github.com/sepo27/libj/commit/aa621e9))
+* feat(bar): Initialize ([0910475](https://github.com/sepo27/libj/commit/0910475))
+
 ## <small>0.1.9 (2026-12-29)</small>
 
 * feat(foo): Dummy update ([42f15f7](https://github.com/sepo27/libj/commit/42f15f7))
