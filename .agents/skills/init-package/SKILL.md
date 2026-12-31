@@ -15,6 +15,7 @@ Use this skill when initializing a package in this repository.
    - Copy `./.package-init/package.template.json` to the new package as `package.json`.
    - Set the package name to `@libj/{name}`.
    - Ask the user for a description and keywords.
+   - Mind a `version` script for changelog generation, using the package-specific scope `@libj/{name}`:
    - Initialize the package with PNPM.
 
 4. Initialize TypeScript:

@@ -2,6 +2,9 @@
   "name": "@libj/bar",
   "version": "0.1.1",
   "description": "Dummy bar package",
+  "scripts": {
+    "version": "conventional-changelog -i CHANGELOG.md -s -n ../../.versionrc.js -l @libj/bar && git add CHANGELOG.md"
+  },
   "main": "dist/index.js",
   "types": "./dist/index.d.ts",
   "files": [
