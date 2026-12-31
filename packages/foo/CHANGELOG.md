@@ -1,3 +1,7 @@
+## <small>0.1.13 (2026-12-31)</small>
+
+* feat(bar): Dummy update ([a9bef70](https://github.com/sepo27/libj/commit/a9bef70))
+
 ## <small>0.1.12 (2026-12-31)</small>
 
 * feat(foo): Added bar dependency ([0a5df9c](https://github.com/sepo27/libj/commit/0a5df9c))
