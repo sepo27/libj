@@ -1,2 +1,6 @@
 // Change 10
-console.log("foo package code here ...");
+
+import { bar } from '@libj/bar';
+// import { bar } from "../../bar/src";
+
+console.log(`Need to do - ${bar()}`);

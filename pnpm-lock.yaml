@@ -25,6 +25,10 @@ importers:
         version: 7.0.2
 
   packages/foo:
+    dependencies:
+      '@libj/bar':
+        specifier: workspace:*
+        version: link:../bar
     devDependencies:
       typescript:
         specifier: ^7.0.2
