@@ -1,6 +1,6 @@
 {
   "name": "@libj/bar",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Dummy bar package",
   "scripts": {
     "version": "conventional-changelog -i CHANGELOG.md -s -n ../../.versionrc.js -l @libj/bar && git add CHANGELOG.md"
